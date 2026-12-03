@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://gugletestprod26.github.io/topokna-mojka-okon/sitemap.xml
